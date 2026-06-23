@@ -1,0 +1,51 @@
+Linux is a free and open source operating system kernel.
+It was created by Linus Torvalds in 1991.
+Linux is widely used in servers around the world.
+Many embedded systems run Linux.
+Android is based on the Linux kernel.
+Linux supports multitasking and multiuser operation.
+The kernel manages hardware resources.
+Device drivers are part of the Linux kernel.
+Linux follows a modular architecture.
+Kernel modules can be loaded dynamically.
+The Linux file system is hierarchical.
+Everything in Linux is treated as a file.
+The root directory is represented by slash.
+The /dev directory contains device files.
+The /proc directory provides process information.
+The /sys directory exposes kernel objects.
+System calls provide user to kernel interaction.
+Processes are created using fork.
+Programs are executed using exec family calls.
+Threads share the same address space.
+Linux supports virtual memory.
+Memory management is handled by the kernel.
+The scheduler decides which process runs.
+Linux provides process isolation.
+Signals are used for interprocess communication.
+Pipes enable communication between processes.
+Sockets are used for network communication.
+Linux supports TCP and UDP protocols.
+The bash shell is commonly used.
+Commands are executed through the shell.
+Permissions control file access.
+Each file has owner and group information.
+Read write and execute permissions are supported.
+The chmod command changes permissions.
+The chown command changes ownership.
+The ps command shows running processes.
+The top command monitors system activity.
+The kill command sends signals to processes.
+The dmesg command displays kernel messages.
+The ls command lists directory contents.
+The cat command displays file contents.
+The grep command searches text patterns.
+The find command locates files.
+The mount command attaches file systems.
+The umount command detaches file systems.
+The insmod command loads kernel modules.
+The rmmod command removes kernel modules.
+The lsmod command lists loaded modules.
+Character drivers transfer data as streams.
+Block drivers manage storage devices.
+Linux is widely used in embedded development.

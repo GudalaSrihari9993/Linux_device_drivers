@@ -1,0 +1,1 @@
+cmd_/home/engineer/Documents/Project_SHIFT/workspace/ldd/custom_drivers/003_pseudio_char_driver_multiple/pcd_n.mod := { echo  /home/engineer/Documents/Project_SHIFT/workspace/ldd/custom_drivers/003_pseudio_char_driver_multiple/pcd_n.o;  echo; } > /home/engineer/Documents/Project_SHIFT/workspace/ldd/custom_drivers/003_pseudio_char_driver_multiple/pcd_n.mod

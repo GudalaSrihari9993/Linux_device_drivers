@@ -1,0 +1,1 @@
+cmd_/home/engineer/Documents/Project_SHIFT/workspace/ldd/custom_drivers/002pseudo_char_driver/modules.order := {   echo /home/engineer/Documents/Project_SHIFT/workspace/ldd/custom_drivers/002pseudo_char_driver/main.ko; :; } | awk '!x[$$0]++' - > /home/engineer/Documents/Project_SHIFT/workspace/ldd/custom_drivers/002pseudo_char_driver/modules.order
