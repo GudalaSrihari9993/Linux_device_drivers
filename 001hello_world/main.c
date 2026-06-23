@@ -16,3 +16,4 @@ MODULE_LICENSE("GPL");
 MODULE_AUTHOR("SRIHARI");
 MODULE_DESCRIPTION("A simple hello world kernel module");
 MODULE_INFO(board,"BeagleBone Black Rev A5");
+//hello this is my first driver 
